@@ -25,4 +25,4 @@
 ## Planning
 
 * **Begindatum:** 07-12-2026
-* **Einddatum:** 21-12-2026
+* **Einddatum:** 14-12-2026
